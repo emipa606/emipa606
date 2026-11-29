@@ -10,7 +10,7 @@
 | C#                        |        1,080 hrs 3 mins        |
 | Binary                    |        413 hrs 17 mins         |
 | XML                       |        280 hrs 17 mins         |
-| PowerShell                |        272 hrs 30 mins         |
+| PowerShell                |        272 hrs 32 mins         |
 | Other                     |        150 hrs 13 mins         |
 +---------------------------+--------------------------------+
 
@@ -19,9 +19,9 @@
 | Editors                   | Total Hours                    |
 +---------------------------+--------------------------------+
 | Visual Studio             |       1,684 hrs 50 mins        |
-| VS Code                   |         394 hrs 3 mins         |
+| VS Code                   |         394 hrs 4 mins         |
 | Notepad++                 |        260 hrs 10 mins         |
-| Copilot CLI               |         3 hrs 32 mins          |
+| Copilot CLI               |         3 hrs 35 mins          |
 | Copilot                   |            43 mins             |
 | Codex Vscode              |            29 mins             |
 | Dev                       |             1 min              |
@@ -31,12 +31,14 @@
 +----------- All Time Stats for Operating Systems -----------+
 | Operating Systems         | Total Hours                    |
 +---------------------------+--------------------------------+
-| Windows                   |       2,343 hrs 52 mins        |
+| Windows                   |       2,343 hrs 56 mins        |
 | Unknown OS                |            27 mins             |
 +---------------------------+--------------------------------+
 ```
 
 [//]: # (end-wakatime-stats)
+
+
 
 
 
