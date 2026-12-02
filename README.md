@@ -7,9 +7,9 @@
 +--------- All Time Stats for Programming Languages ---------+
 | Programming Languages     | Total Hours                    |
 +---------------------------+--------------------------------+
-| C#                        |       1,081 hrs 13 mins        |
-| Binary                    |        413 hrs 32 mins         |
-| XML                       |        280 hrs 18 mins         |
+| C#                        |       1,081 hrs 35 mins        |
+| Binary                    |        413 hrs 33 mins         |
+| XML                       |        280 hrs 19 mins         |
 | PowerShell                |         273 hrs 1 min          |
 | Other                     |        150 hrs 17 mins         |
 +---------------------------+--------------------------------+
@@ -18,7 +18,7 @@
 +---------------- All Time Stats for Editors ----------------+
 | Editors                   | Total Hours                    |
 +---------------------------+--------------------------------+
-| Visual Studio             |       1,686 hrs 20 mins        |
+| Visual Studio             |       1,686 hrs 45 mins        |
 | VS Code                   |        394 hrs 23 mins         |
 | Notepad++                 |        260 hrs 10 mins         |
 | Copilot CLI               |         3 hrs 49 mins          |
@@ -31,12 +31,14 @@
 +----------- All Time Stats for Operating Systems -----------+
 | Operating Systems         | Total Hours                    |
 +---------------------------+--------------------------------+
-| Windows                   |           2,346 hrs            |
+| Windows                   |       2,346 hrs 25 mins        |
 | Unknown OS                |            27 mins             |
 +---------------------------+--------------------------------+
 ```
 
 [//]: # (end-wakatime-stats)
+
+
 
 
 
